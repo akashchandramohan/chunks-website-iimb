@@ -9,27 +9,27 @@
   /* ---------- product catalogue (prices in rupees) ---------- */
   var PRODUCTS = {
     'nutella-filled': {
-      name: 'Nutella Filled', img: 'images/nutella-filled.jpg',
+      name: 'Nutella Filled', img: 'nutella-filled.jpg',
       packs: { 3: 387, 5: 599, 10: 1149 }, compare: { 3: 447 }
     },
     'brookie': {
-      name: 'Brookie', img: 'images/brookie.jpg',
+      name: 'Brookie', img: 'brookie.jpg',
       packs: { 3: 327, 5: 519, 10: 999 }, compare: { 3: 387 }
     },
     'chocolate-chip': {
-      name: 'Chocolate Chip', img: 'images/chocolate-chip.jpg',
+      name: 'Chocolate Chip', img: 'chocolate-chip.jpg',
       packs: { 3: 267, 5: 419, 10: 799 }, compare: { 3: 297 }
     },
     'box-of-3': {
-      name: 'Box of 3 (one of each)', img: 'images/box-of-3.jpg',
+      name: 'Box of 3 (one of each)', img: 'box-of-3.jpg',
       packs: { 1: 299 }, compare: { 1: 377 }
     },
     'tin-nutella': {
-      name: 'Nutella Filled Cookie Tin', img: 'images/tin-nutella.png',
+      name: 'Nutella Filled Cookie Tin', img: 'tin-nutella.png',
       packs: { 1: 749 }, compare: { 1: 899 }
     },
     'tin-chocolate-chip': {
-      name: 'Chocolate Chip Cookie Tin', img: 'images/tin-chocolate-chip.png',
+      name: 'Chocolate Chip Cookie Tin', img: 'tin-chocolate-chip.png',
       packs: { 1: 549 }, compare: { 1: 699 }
     }
   };
